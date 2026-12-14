@@ -1,2 +1,2 @@
-# yangmingshan-trip
-Yangmingshan &amp; Jinshan Day Trip
+# yangming Mt.-trip
+Yangming Mt. &amp; Jinshan Day Trip
